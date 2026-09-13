@@ -1,0 +1,13 @@
+{
+  "id": "Pads",
+  "name": "Performance Pads",
+  "icon": "\ud83d\udfe8",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: PERFORMANCE PADS \u2014 velocity-sensitive pad grid, MIDI mapping, pitch bend wheels & drumkit trigger surface.",
+  "topic": "APK.audio/Gui/Display/Pads",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.Pads/index.html"
+}
