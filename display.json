@@ -9,5 +9,5 @@
   "description": "EVENT: PERFORMANCE PADS \u2014 velocity-sensitive pad grid, MIDI mapping, pitch bend wheels & drumkit trigger surface.",
   "topic": "APK.audio/Gui/Display/Pads",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Pads/index.html"
+  "app": "APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html"
 }
