@@ -1,4 +1,5 @@
-# Roadmap & Development Plans — AUDIO.Pads
+# Roadmap — MIDI.DRUM.pads
 
-## 🛣 Development Goals
-Expand WebAudio/AudioWorklet node graph processing, parameter MIDI/OSC automation, and preset serialization.
+Current state: a snapshot of `AUDIO.Sampler/libControl/Pads/` (pads, MIDI, numpad, latching pitch wheel, factory and user drum sets); it runs only inside Sampler.Like.Audio, and its own `index.html` is a placeholder.
+
+Plans are not kept here. They live as cards in `APK:Documentation/🛣Roadmap/roadmap.htm`.

@@ -1,9 +1,6 @@
-# Documentation Index — AUDIO.Pads
+# Documentation Index — MIDI.DRUM.pads
 
-## 📌 Documentation Overview
-This repository contains technical documentation, architecture notes, roadmap plans, and issue tracking for `AUDIO.Pads`, aligned with `APK:Documentation` standards.
-
-## 📁 Document Categories
+Technical notes and known issues for the Performance Pads (`MIDI.DRUM.pads`, the pads of Sampler.Like.Audio).
 
 ### Issues
 - [Known Issues](Issues/KNOWN_ISSUES.md)
@@ -12,7 +9,4 @@ This repository contains technical documentation, architecture notes, roadmap pl
 - [Architecture Notes](Notes/ARCHITECTURE_NOTES.md)
 
 ### Plans
-- [Roadmap](Plans/ROADMAP.md)
-
----
-*Aligned with `APK:Documentation` standards.*
+- [Roadmap](Plans/ROADMAP.md) — a pointer; plans live in `APK:Documentation/🛣Roadmap/roadmap.htm`.
