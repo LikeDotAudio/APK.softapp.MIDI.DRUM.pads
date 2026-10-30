@@ -75,5 +75,5 @@ Where this repository departs from the soft-app doctrine (`APK:Documentation/�
 See [Documentation/README.md](Documentation/README.md). Plans live in `APK:Documentation/🛣Roadmap/roadmap.htm`.
 
 <!-- wiki:smoke -->
-**Smoke test** — ✅ PASS 2/2 since 2026-10-30 12:50 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+**Smoke test** — ✅ PASS 2/2 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
 <!-- /wiki:smoke -->
