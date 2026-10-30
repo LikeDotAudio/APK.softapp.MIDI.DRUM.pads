@@ -1,13 +1,14 @@
 {
   "id": "Pads",
   "name": "Performance Pads",
-  "icon": "\ud83d\udfe8",
+  "icon": "🟨",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: PERFORMANCE PADS \u2014 velocity-sensitive pad grid, MIDI mapping, pitch bend wheels & drumkit trigger surface.",
-  "topic": "APK.audio/Gui/Display/Pads",
+  "description": "EVENT: PERFORMANCE PADS — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The pad grid runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Pads/Pads.jsx).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html"
+  "app": "APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
