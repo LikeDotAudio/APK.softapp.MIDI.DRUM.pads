@@ -65,7 +65,7 @@ What the code actually holds to:
 6. **Factory content is read-only.** Factory sets can be loaded but never deleted (`isFactorySet`, `AUDIO.Sampler/libControl/Pads/useSamplerSets.js`).
 7. **Imperative where React would churn.** Sequencer-driven glows set styles directly so 16th-note flashes do not re-render (`AUDIO.Sampler/libControl/Pads/Pads.jsx`, `AUDIO.Sampler/libControl/Pads/useMidiPads.js` `startGlow`).
 
-Where this repository departs from the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/`): the entry point declared in `display.json` is not the app (Law 1), and the source is a second copy of another app's folder rather than one app with one name (Law 3).
+Where this repository departs from the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/`): the entry point declared in `display.json` is not the app (Law 1): it opens an empty frame while the pads run inside the Sampler.
 
 ---
 

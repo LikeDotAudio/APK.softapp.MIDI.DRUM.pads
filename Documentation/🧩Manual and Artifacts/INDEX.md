@@ -7,5 +7,6 @@ How to use it and how it is built.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [ARCHITECTURE_NOTES.md](ARCHITECTURE_NOTES.md) | Architecture Notes — MIDI.DRUM.pads |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — MIDI.DRUM.pads |
+| [SMOKE.md](SMOKE.md) | Smoke test — MIDI.DRUM.pads |
 <!-- /wiki:index -->

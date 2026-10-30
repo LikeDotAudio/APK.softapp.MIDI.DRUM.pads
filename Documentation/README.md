@@ -1,22 +1,13 @@
-# Documentation Index — MIDI.DRUM.pads
+# 📚 MIDI.DRUM.pads — Wiki
 
-Technical notes and known issues for the Performance Pads (`MIDI.DRUM.pads`, the pads of Sampler.Like.Audio).
-
-### Issues
-- [Known Issues](Issues/KNOWN_ISSUES.md)
-
-### Notes
-- [Architecture Notes](Notes/ARCHITECTURE_NOTES.md)
-
-### Plans
-- [Roadmap](Plans/ROADMAP.md) — a pointer; plans live in `APK:Documentation/🛣Roadmap/roadmap.htm`.
+The documentation for the Performance Pads (`MIDI.DRUM.pads`), in the same lanes as the APK.audio monorepo's root `Documentation/`. The front door is the repo's [README](../README.md); the pads' code lives in `AUDIO.Sampler/libControl/Pads/`. Plans live in the root's `Documentation/🛣Roadmap/roadmap.htm`.
 
 <!-- wiki:lanes -->
 | Lane | Pages | What |
 |---|---:|---|
-| [🏛Philosophy](%F0%9F%8F%9BPhilosophy/INDEX.md) | 0 | The principles this code keeps, each pointed at the code that keeps it. |
-| [🧩Manual and Artifacts](%F0%9F%A7%A9Manual%20and%20Artifacts/INDEX.md) | 1 | How to use it and how it is built. |
-| [🌍Publishing](%F0%9F%8C%8DPublishing/INDEX.md) | 0 | How it is built, shipped, and where it lands — its delivery. |
+| [🏛Philosophy](%F0%9F%8F%9BPhilosophy/INDEX.md) | 1 | The principles this code keeps, each pointed at the code that keeps it. |
+| [🧩Manual and Artifacts](%F0%9F%A7%A9Manual%20and%20Artifacts/INDEX.md) | 2 | How to use it and how it is built. |
+| [🌍Publishing](%F0%9F%8C%8DPublishing/INDEX.md) | 1 | How it is built, shipped, and where it lands — its delivery. |
 | [🔍Audits](%F0%9F%94%8DAudits/INDEX.md) | 1 | Findings against the built thing; known issues, measured. |
 | [🛣Roadmap](%F0%9F%9B%A3Roadmap/INDEX.md) | 1 | Plans are not kept here: every plan is a card in the APK.audio monorepo's `Documentation/🛣Roadmap/roadmap.htm`. |
 | [💡Notes and Ideas](%F0%9F%92%A1Notes%20and%20Ideas/INDEX.md) | 0 | Loose notes and ideas not yet filed. |
