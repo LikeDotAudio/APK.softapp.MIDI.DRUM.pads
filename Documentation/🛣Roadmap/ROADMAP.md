@@ -1,5 +1,5 @@
 # Roadmap — MIDI.DRUM.pads
 
-Current state: a snapshot of `AUDIO.Sampler/libControl/Pads/` (pads, MIDI, numpad, latching pitch wheel, factory and user drum sets); it runs only inside Sampler.Like.Audio, and its own `index.html` is a placeholder.
+Current state: no pad code here. The pads (grid, Web MIDI, numpad, latching pitch wheel, factory and user drum sets) live once, in `AUDIO.Sampler/libControl/Pads/`, and run inside Sampler.Like.Audio. The Launch Pad tile (`display.json` `app`) opens the Sampler; this repo's `index.html` is a pointer page to it. The byte-identical snapshot this repo once held was removed by LOOSE-synth-drum.
 
 Plans are not kept here. They live as cards in `APK:Documentation/🛣Roadmap/roadmap.htm`.

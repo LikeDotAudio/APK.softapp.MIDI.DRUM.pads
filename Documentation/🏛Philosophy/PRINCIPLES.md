@@ -10,10 +10,9 @@ This repository is a Launch Pad entry; the pads' code is kept once, in `AUDIO.Sa
 | **Where the hand is, the pad is.** The numpad maps by grid position, not pad number; velocity comes from where the pad is struck (centre 100, edge 10). | `useKeyboardPads.js`, `useSamplerPads.js` |
 | **The bus carries the assignment, in the grammar already spoken.** Pad samples go out as `APK.audio/Gui/DrumKit/<pad>/sample` because the OS bus reader and the BareMetal SPOG bridge already use that prefix. | `AUDIO.Sampler/libControl/Pads/useSamplerState.js:17`, `:69` |
 | **Factory content is read-only.** Factory sets load but never delete. | `useSamplerSets.js:508` (`isFactorySet`) |
+| **The contract is written by its owner.** The pads' bus topics and payloads are documented in AUDIO.Sampler's Architecture ("Bus"); this repo links there and keeps no copy. | `README.md` "What it publishes and reads" |
+| **The tile opens the app (Soft Apps Law 1).** `display.json` `app` is the Sampler, where the pads run; the tile is kept (not deleted) so a standalone pads module could take it back by changing one field. | `display.json` `app` |
 | **Keep going when the browser says no.** `localStorage` is wrapped in `try/catch`, a bad retained payload is skipped, missing Web MIDI is a status line. | `useSamplerSets.js`, `useSamplerState.js`, `useMidiPads.js` |
 
 ## Where it falls short
-- The `display.json` entry (`index.html`) is an empty frame: it loads no script (Soft Apps Law 1 — the declared entry is not the app).
-- `index.html` links `../../APK:FrontEnd/styles/apkos.css`, which does not exist.
-- `display.json` declares `APK.audio/Gui/Display/Pads`; nothing publishes on it.
-- `Pads.jsx` defines a module-scope `loadDrumSets` that is never called (the live one is inside `useSamplerSets`).
+- `Pads.jsx` (in AUDIO.Sampler) defines a module-scope `loadDrumSets` that is never called (the live one is inside `useSamplerSets`).

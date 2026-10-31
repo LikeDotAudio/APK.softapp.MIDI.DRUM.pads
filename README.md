@@ -27,27 +27,20 @@ The pads' code is not in this repository. It lives once, in `AUDIO.Sampler/libCo
 | `AUDIO.Sampler/libControl/Pads/useSamplerSets.js` | Drum sets: eight factory sets (`APK 404` … `APK 484`) plus user sets |
 | `AUDIO.Sampler/libControl/Pads/midiNoteName.js` | MIDI note number → name |
 
-`index.html` is a static placeholder page (header only, empty `#app-viewport`); it loads no script.
+`index.html` is a static pointer page: it says the pads are not built here and links to the Sampler; it loads no script.
 
 ---
 
 ## 📡 What it publishes and reads
 
-| Topic / store | Direction | Payload | Where |
-|---|---|---|---|
-| `APK.audio/Gui/DrumKit/<pad>/sample` | publish + read | `{ "name", "folder" }` per pad | `AUDIO.Sampler/libControl/Pads/useSamplerState.js` |
-| `APK.audio/Gui/DrumSets` | shared state (`useMqttState`) | `{ "items": { <setName>: [pad…] } }` | `AUDIO.Sampler/libControl/Pads/useSamplerSets.js` |
-| `localStorage.oaDrumSets` | local mirror of the user sets | same `items` object | `AUDIO.Sampler/libControl/Pads/useSamplerSets.js` |
-| `window` events | in: `oa-drum-play`, `oa-synth-rendered`; out: `oa-close-config` | — | `AUDIO.Sampler/libControl/Pads/Pads.jsx`, `AUDIO.Sampler/libControl/Pads/PadWave.jsx` |
+Nothing from this repository. The pads' bus contract (`APK.audio/Gui/DrumKit/<pad>/sample`, `APK.audio/Gui/DrumSets`, the `localStorage` mirror and the `window` events) is written once, by its owner: [AUDIO.Sampler — Architecture, "Bus"](../AUDIO.Sampler/Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/ARCHITECTURE.md#bus). It is not copied here, so it cannot drift.
 
-`display.json` declares the window topic `APK.audio/Gui/Display/Pads`; no code in this repository publishes on it. The header of `AUDIO.Sampler/libControl/Pads/useSamplerState.js` explains why the pad assignment lives on `Gui/DrumKit/…` and not under `Gui/Display/…`.
-
-Factory sets fetch their samples from `./SampleLibrary/APK 4x4/…`, relative to the host page — that folder exists in `AUDIO.Sampler/SampleLibrary/`, not here.
+`display.json` declares no `topic`; the OS gives the display its default identity topic and nothing publishes on it.
 
 ---
 
 ## 🚀 Usage & Integration
-* **Web Portal Entry**: `APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html` (the `app` key of `display.json`; shows the placeholder page). The working pads are opened through **Sampler.Like.Audio** (`AUDIO.Sampler/index.html`).
+* **Launch Pad tile**: **Performance Pads** opens **Sampler.Like.Audio** (`display.json` `app` = `APK:Softapps/AUDIO/AUDIO.Sampler/index.html`), where the pads run. `APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html` is a pointer page to it.
 * **Remote Repository**: https://github.com/LikeDotAudio/APK.softapp.MIDI.DRUM.pads
 * **To change the pads**: edit `AUDIO.Sampler/libControl/Pads/` and rebuild the Sampler.
 * **Check**: `npm test` in `AUDIO.Sampler/` (the pads are compiled only by the Sampler's build).
@@ -65,7 +58,7 @@ What the code actually holds to:
 6. **Factory content is read-only.** Factory sets can be loaded but never deleted (`isFactorySet`, `AUDIO.Sampler/libControl/Pads/useSamplerSets.js`).
 7. **Imperative where React would churn.** Sequencer-driven glows set styles directly so 16th-note flashes do not re-render (`AUDIO.Sampler/libControl/Pads/Pads.jsx`, `AUDIO.Sampler/libControl/Pads/useMidiPads.js` `startGlow`).
 
-Where this repository departs from the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/`): the entry point declared in `display.json` is not the app (Law 1): it opens an empty frame while the pads run inside the Sampler.
+How it keeps the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/`, Law 1: the entry point is the app): the tile's `app` is the Sampler, so opening Performance Pads opens working pads. The tile is kept, not removed, so a later standalone pads module can take it back by changing one field.
 
 ---
 
