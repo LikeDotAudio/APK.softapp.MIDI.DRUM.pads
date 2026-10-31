@@ -4,7 +4,7 @@
 Nothing here builds: two static files. `node --test` (repo root, Node 20+) runs `test/pointer.test.mjs`. The pads are built and tested by AUDIO.Sampler (`npm run build` → `node build.mjs`; `npm test`). `.apk.scripts/smoke.py` (root) checks HEAD is on origin and the page answers — see [SMOKE.md](../%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md). No CI workflow in this repo; the check is the local `node --test`.
 
 ## Where it lands
-- **apk.audio** — `https://apk.audio/APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html` (the pointer page; the tile itself opens the Sampler). The APK.audio root's `.github/workflows/ci.yml` uploads the Softapps tree with `PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/deploy.py` on a push to the root's `main`; this repo reaches it through a submodule bump (`.apk.scripts/deploy_all.py`).
+- **apk.audio** — `https://apk.audio/APK:Softapps/AUDIO/MIDI.DRUM.pads/index.html` (the pointer page; the tile itself opens the Sampler). The APK.audio root's `.github/workflows/ci.yml` uploads the Softapps tree with `.apk.scripts/deploy.py (root)` on a push to the root's `main`; this repo reaches it through a submodule bump (`.apk.scripts/deploy_all.py`).
 - **A node** — copied with the Softapps tree into WEB.Frontend-Assets (`/srv/www/Softapps`) and Storage-Portal (`DATABASE.server.SQL`, `:8080`). After an edit: `up-stack.sh WEB.Frontend-Assets` and `up-stack.sh DATABASE.server.SQL`.
 - The working pads ship inside AUDIO.Sampler's bundles, by that repo's delivery.
 
