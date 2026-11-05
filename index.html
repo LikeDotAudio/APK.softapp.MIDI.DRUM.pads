@@ -34,5 +34,40 @@
       </div>
     </main>
   </div>
+  <!-- The SDK: the ? help (F1) says what this pointer is and where the real controls are. -->
+  <script src="./vendor/apk-contracts/apk-contracts.global.js"></script>
+  <script src="./vendor/apk-softapp/apk-softapp.js"></script>
+  <script>
+    if (window.APKSoftapp) window.APKSoftapp.describe({
+      "name": "Pads.Like.Audio — Performance Pads",
+      "does": "A launcher pointer: no interface or engine here. Performance Pads runs inside the Sampler (the pad grid, libControl/Pads/Pads.jsx).",
+      "inputs": [
+        {
+          "name": "Pad hits",
+          "from": "the pad grid in the Sampler (not this page)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Audio",
+          "to": "the Sampler mix, as the pad samples play (not this page)",
+          "kind": "audio"
+        }
+      ],
+      "controls": [
+        {
+          "name": "Open the Sampler",
+          "how": "the link on this page"
+        },
+        {
+          "name": "Performance Pads faceplate",
+          "how": "The pad grid in the Sampler (this page has none)"
+        }
+      ],
+      "problems": [
+        "http_not_found"
+      ]
+    });
+  </script>
 </body>
 </html>
