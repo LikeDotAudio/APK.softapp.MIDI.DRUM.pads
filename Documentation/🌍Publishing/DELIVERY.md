@@ -21,5 +21,14 @@ Part of the OS Launch Pad (tile **Performance Pads**) and, through it, of AUDIO.
 - **Shared palette** — the inline Tier 1/Tier 2 palette block is replaced by `<link rel="stylesheet" href="/FrontEnd/shared/apk-palette.css">` (WEB.Frontend-Assets, foundation W09); only layout CSS stays local. Verified by `test/pointer.test.mjs` (no literal colours left).
 - **WS-07 brand accent as an rgb() literal** (from the SDK/contracts audit, LOOSE-sdk-midi-drum-pads) — `index.html`'s `--pal-orange: rgb(244, 144, 44)` went with the inline palette block (commit 9d88cd0); the accent now comes from `/FrontEnd/shared/apk-palette.css`, which `apk-palette.test.js` holds to `contracts/tokens/brand.json`. Verified: `grep -nE 'rgba?\(\s*244\s*,\s*144\s*,\s*44|#f4902c' index.html` is empty; `test/pointer.test.mjs` fails on any literal colour; root `check_brand_colour.py` ok (974 ≤ baseline 1002).
 
+## Delivered 2026-11-11 – 2026-11-12
+
+From this repository's own commits (the commit message is the record):
+
+- vendor: apk-contracts web bundle refreshed from contracts/generated/web (report.ts: LogLine + ProblemRecord, System/Problems family) (`6516549`)
+- vendor/apk-softapp: re-vendored — every problem card is reported through the SDK (ROAD-3695 step 2) (`ed122ce`)
+- vendor: apk-contracts web bundle refreshed from contracts/generated/web (five report codes, ROAD-3695; unit-gate, ROAD-3684) (`8b559fa`)
+- re-vendor apk-contracts web bundle: contracts 2.4.0 retires APK.audio/Tests/{suite} (ROAD-3729) (`1b6ac9c`)
+
 ## Releases
 - **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
