@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — MIDI.DRUM.pads |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.MIDI.DRUM.pads — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — MIDI.DRUM.pads |
 <!-- /wiki:index -->
