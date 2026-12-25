@@ -45,4 +45,4 @@ A grid of pads shows the sound name, the note name and the pad number. Pad 1 is 
 
 ## Limits
 * This repository has no pad code.
-* Factory sets can be loaded but not deleted.
+* You can load factory sets, but you cannot delete them.
