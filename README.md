@@ -65,6 +65,12 @@ How it keeps the soft-app doctrine (`APK:Documentation/🏛Philosophy/Soft Apps/
 ## 📚 Documentation
 See [Documentation/README.md](Documentation/README.md). Plans live in `APK:Documentation/🛣Roadmap/roadmap.htm`.
 
+## Manual and references
+* [User manual](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/MANUAL.md)
+* [Contracts](Documentation/%F0%9F%A4%9DStandards%20and%20Protocols/CONTRACTS.md)
+* [Character of the code](Documentation/%F0%9F%8F%9BPhilosophy/CHARACTER.md)
+* [Development ideas](Documentation/%F0%9F%92%A1Notes%20and%20Ideas/DEVELOPMENT-IDEAS.md)
+
 <!-- wiki:smoke -->
 **Smoke test** — ✅ PASS 2/2 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
 <!-- /wiki:smoke -->
